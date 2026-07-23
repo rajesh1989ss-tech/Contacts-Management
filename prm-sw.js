@@ -1,6 +1,6 @@
 /* PRM service worker — network-first, cache fallback (Ship Suite convention) */
-const CACHE='prm-v3';
-const CORE=['./relations.html','./prm.webmanifest','./prm-192.png','./prm-512.png'];
+const CACHE='prm-v4';
+const CORE=['./','./index.html','./relations.html','./prm.webmanifest','./prm-192.png','./prm-512.png'];
 self.addEventListener('install',e=>{
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)));
